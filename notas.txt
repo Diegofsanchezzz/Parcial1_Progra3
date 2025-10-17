@@ -1,0 +1,322 @@
+programación 3 
+
+Clase 1
+
+los datos que voy a ver los saco del servidor(BACKEND), la base de datos puede o bien estar dentro del servidor o puede estar afuera 
+
+-buscar: Fuente de la verdad dentro del servidor
+
+-que hace apache
+
+-RUTAS ABSOLUTAS Y RELATIVAS
+
+
+PAGINA WEB
+ES UN DOCUMENTO HTML
+HTML ES UN TIPO DE DOCUMENTO
+HAY ESTATICAS O DINAMICAS
+
+HTML representa el contenido y ssl representa la apariencia del contenido
+
+Sintaxis html:
+
+<h1 align="center"> ... </h1>
+
+
+Atributos
+Son configuraciones adicionales de los elementos que ajustan su comportamiento de diversas formas.
+
+Valores
+Nos permiten definir las configuraciones. Siempre van a estar escritos entre comillas " " y luego de un signo de igual =.
+
+Contenido
+Todo aquello que escribamos entre las etiquetas de apertura y cierre de un elemento, conformarán su contenido.
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">  <!-- para evitar error como la ñ en otros idiomas y asi --> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!--le indica al browser como debe leer la pagina, de ancho a ancho y al 100%  --> 
+
+    <title>Clase 1</title>  <!-- esto es lo unico que va a ver el usuario  --> 
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+    <h1>Titulo</h1>
+    <h2> Sub Titulo</h2>
+</body>
+
+</html>
+
+
+
+EDITANDO NUESTRAS LISTAS ORDENADAS
+
+<ol type="1">
+Atributo → type
+Nos permite cambiar él tipo de viñeta de la lista.
+
+Valor
+1 - Numérica
+A - Alfabética (mayúscula)
+I - Numérica romana
+
+
+<ol start="5">
+Atributo → start
+Nos permite modificar desde donde empieza nuestra lista
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Clase 2
+
+                           <div>
+
+En HTML, la etiqueta <div> significa "division" (división o contenedor).
+Su función principal es agrupar elementos para poder organizarlos y darles estilo o comportamiento en conjunto.
+
+👉 En otras palabras:
+
+No tiene un significado semántico (no dice “esto es un párrafo”, “esto es un título”, etc.), solo es un contenedor genérico.
+
+Sirve para separar secciones dentro de una página web.
+
+Normalmente se combina con CSS para aplicar estilos (colores, márgenes, tamaños, posiciones).
+
+También puede usarse con JavaScript para manipular todo lo que contiene.
+
+🔑 En resumen:
+<div> es un bloque contenedor genérico que se usa para estructurar y dar estilo a secciones de una página web.
+
+
+
+                        required
+
+es lo que hace que no puedas avanzar o terminar el formularo por dejar ese campo vacio
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+CLASE 3
+
+
+BUSCAR:
+-MODELO DE CAJA
+
+
+LA VENTAJA DE MARCAR LOS TAMAÑOS CON PORCENTAJE ES QUE EL ENCUADRE SIEMPRE ES LA MISMA, SE VA AJUSTANDO, DEPENDE SI NECESITAS % O PX. DEPENDE DE LA PROPORCION
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+CLASE 4
+
+BUSCAR:
+
+-Que hace:
+flex-direction: column;
+            flex-wrap: ;
+
+
+revisar imagen en la carpeta de la clase donde esta detallado cada cosa y buscar desde ahí para que funciona
+
+🔹 Concepto básico
+
+Container (contenedor): El elemento padre donde aplicas display: flex o inline-flex.
+
+Items (ítems): Los elementos hijos dentro del contenedor que se distribuyen con flexbox.
+
+.container {
+  display: flex; /* o inline-flex */
+}
+
+🔹 Propiedades del contenedor
+
+flex-direction
+Define la dirección principal en la que se colocan los ítems.
+
+flex-direction: row | row-reverse | column | column-reverse;
+
+
+row: en fila (izq → der, por defecto).
+
+row-reverse: fila invertida (der → izq).
+
+column: en columna (arriba → abajo).
+
+column-reverse: columna invertida (abajo → arriba).
+
+flex-wrap
+Indica si los ítems deben ajustarse en varias líneas cuando no entran en el contenedor.
+
+flex-wrap: nowrap | wrap | wrap-reverse;
+
+
+nowrap: todo en una sola línea (por defecto).
+
+wrap: se pasan a otra línea.
+
+wrap-reverse: se pasan a otra línea, pero en orden inverso.
+
+justify-content
+Controla la alineación de los ítems a lo largo del eje principal.
+
+justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;
+
+
+flex-start: al inicio.
+
+flex-end: al final.
+
+center: centrados.
+
+space-between: espacio entre ítems (primer y último pegados a los bordes).
+
+space-around: espacio alrededor (espacios iguales, incluyendo bordes).
+
+space-evenly: espacios iguales entre y en los bordes.
+
+align-items
+Controla la alineación de los ítems en el eje cruzado (perpendicular al principal).
+
+align-items: stretch | flex-start | flex-end | center | baseline;
+
+
+stretch: se estiran para ocupar todo el alto.
+
+flex-start: al inicio del eje cruzado.
+
+flex-end: al final del eje cruzado.
+
+center: centrados en el eje cruzado.
+
+baseline: alineados según la línea base del texto.
+
+align-content
+Solo funciona si hay varias líneas (con flex-wrap). Controla el espacio entre las filas.
+
+align-content: flex-start | flex-end | center | stretch | space-between | space-around;
+
+
+Igual que justify-content, pero aplicado a las líneas de ítems.
+
+🔹 Propiedades de los ítems
+
+order
+Define el orden visual de los ítems, sin importar el orden en el HTML.
+
+order: <número>; /* default 0 */
+
+
+flex-grow, flex-shrink, flex-basis
+Definen cómo un ítem crece, se encoge o define su tamaño base dentro del contenedor.
+
+flex-grow: 1;   /* cuánto crece si sobra espacio */
+flex-shrink: 1; /* cuánto se reduce si falta espacio */
+flex-basis: 50px; /* tamaño base del ítem */
+
+
+align-self
+Permite que un ítem tenga su propia alineación en el eje cruzado (sobrescribe align-items).
+
+align-self: auto | flex-start | flex-end | center | baseline | stretch;
+
+
+
+- porque aveces se pone aveces primero un punto y después un #:
+
+En CSS, el punto (.) y el numeral (#) no significan lo mismo:
+
+. (punto) → selecciona una clase
+
+.item {
+    /* estilos que se aplican a todos los elementos con class="item" */
+}
+
+
+# (numeral) → selecciona un id
+
+#boton {
+    /* estilos que se aplican solo al elemento con id="boton" */
+}
+
+
+🔑 Diferencias principales:
+
+Un id (#) debe ser único en la página (solo un elemento con ese id).
+
+Una clase (.) se puede reutilizar en muchos elementos.
+
+Si un elemento tiene ambos (class="item" y id="boton"), entonces se pueden combinar reglas:
+
+#boton.item {
+    /* estilos que aplican solo si el elemento tiene id="boton" Y clase="item" */
+}
+
+
+buscar que hacen los grid-template:
+
+ 
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+                                    CLASE 5
+
+-Los objetos son mutables en cualquier momento y vale para todos
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+				CLASE 6
+
+-que hace let, console.log,
+
+que es un const
+
+- ver como funcionan los siguientes:     // .map .forEach .filter .find .reduce .include .slice .spice 
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+				CLASE 7
+
+
+-que hace addEventListener
+
+-diferencia entre propiedad y método y que es cada uno.
+
+-que hace let
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+				CLASE 8
+
+que hace :
+
+event.preventDefault();
+

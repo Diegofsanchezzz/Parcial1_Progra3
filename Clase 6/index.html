@@ -1,0 +1,63 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/Clase 6/style.css">
+</head>
+<body>
+    //las tres primeroas con las mas importantes
+    //<h1 onclick="" onsubmit="" onchange="" onkeypress="" onkeydown="" onmousemove="" onscroll="" onresize="">Titulo</h1>
+    //<h1 onclick="saludar ()">Titulo</h1>
+    <h1 id="titulo">Titulo</h1>
+    <form id="formulario">
+
+    <input id="input" name="input" placeholder="ingrese un texto ">
+    <input type="submit">
+
+    </form>
+    <script src="./script.js"></script>
+
+
+</body>
+</html>  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Document</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+    <form id="register" action=""  >
+        <div>
+            <label for="name">Nombre de usuario</label>
+            <input id="name" name="name" placeholder="Jhon Doe" type="text" />
+            <p id="errorName" class="error oculto"> 
+                * Debe ingresar un usuario valido
+            </p>
+        </div>
+        <div>
+            <label for="email">Correo Electronico</label>
+            <input id="email" name="email" placeholder="jhon_doe@example.com" type="email" />
+            <p id="errorEmail" class="error oculto"> 
+                * Debe ingresar un email valido
+            </p>
+        </div>
+        <div>
+            <label for="pass">contraseña</label>
+            <input id="pass" name="pass" placeholder="Ingrese su contraseña" type="password" />
+            <p id="errorPassword" class="error oculto"> 
+                * Debe ingresar una clave valida
+            </p>
+        </div>
+        <div>
+            <input type="submit" value="Crear cuenta" class="button" id="button">
+        </div>
+    </form>
+<script src="./script.js"></script>
+</body>
+</html>

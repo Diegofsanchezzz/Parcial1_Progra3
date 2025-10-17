@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .box{
+        height: 50px;
+        width: 50px;
+        background-color: cadetblue;
+        margin: 5px;
+    }
+   
+    .box2{
+        height: 50px;
+        width: 50px;
+        background-color: blue;
+        margin: 5px;
+    }
+
+     .red {
+            background-color: red;
+        }
+    
+    .light{
+        border: solid 1px black;
+    }
+
+</style>
+<body>
+    <!-- <script  src="/Clase 5/index.js"></script> -->
+
+    <div id="hello" class="box">Hello Word</div>
+    <div class="box">div 2</div>
+    <div class="box">div 3</div>
+    <div class="box2">div 4</div>
+    <div class="box2">div 5</div>
+
+    <script>
+        // const div1 = document.getElementById("hello");
+
+        // const divs = document.getElementsByTagName("div");
+
+        // const box = document.querySelector("#hello.box ");
+
+        const cajaRoja = document.querySelectorAll(".box2.red");
+
+        // const caja1 = document.querySelectorAll(".box2.light.red");
+
+        // const caja = document.querySelector(".box2");
+
+        const newDiv = document.createElement("div");
+
+        newDiv.innerText = "Soy un nuevo div";
+
+        newDiv.classList.add("red");
+
+        newDiv.classList.add("box");
+
+        newDiv.classList.add("light");
+
+        newDiv.classList.remove("red");
+
+        document.body.appendChild(newDiv)
+
+
+
+
+        /*
+        function nombrefuncion() {
+        }
+
+        const cambiarTexto =()=>{
+        div1.innerText= "Soy un div";
+        }
+
+        setTimeout()=>{
+        }
+        */
+
+        // console.log(div1);
+
+        // console.log(divs)
+
+        // console.log(box);
+
+        // console.log(cajaRoja);
+        // console.log(caja1);
+        console.log(caja);
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // let resultado = "1" +1;
+        // console.log(resultado)
+    // let numero = 9
+
+    // if (!isNaN("9")) {
+    //     console.log(parseInt(numero))
+    // } 
+    
+    /* esto va a crear un objto en memoria*/
+    // function Suma(params1, params2) {
+    //     return params1  + params2;
+        
+    // }
+    // function EjecutaFuncion(funcion,params1,params2) {
+    //     return funcion(params1,params2);
+        
+    // }
+
+    // let Misuma = function (parametro1,parametro2) {
+    //     return parametro1 + parametro2;
+        
+    // }
+
+    // var suma = (p1,p2)=>{return 1}
+
+    //     console.log(1==1);
+    //     console.log(1=="1"); 
+    //     console.log(1==="1");
+    // // 🔹 == (igualdad débil o abstracta)
+    // // Compara los valores permitiendo conversión de tipos (type coercion).
+    // // En el ejemplo, "1" (string) se convierte a número antes de comparar con 1.
+    // // Resultado: true.
+    //  // 🔹 === (igualdad estricta)
+    // // Compara tanto el valor como el tipo de dato.
+    // // En el ejemplo, 1 es number y "1" es string, como los tipos no coinciden, devuelve false.
+    // // 👉 En la práctica moderna de JavaScript, se recomienda usar === 
+    // // casi siempre, porque evita resultados inesperados debido a conversiones automáticas de tipo.
+
+    //     console.log(2**3);
+
+
+        // como instancear un obejeto 
+        // a = []; es la manera mas comun
+
+        let x = {nombre:"horacio",apellido: "serrano"}; // PERSONA
+        let y = {nombre:"horacio",apellido: "serrano", dni:96654643}; //CIUDADANO
+        
+
+        console.log(x.apellido);
+
+        x.apellido = "coria";
+
+        console.log(x.apellido);
+        
+        x.apellido = 1
+
+        console.log(x.apellido);
+
+        console.log(x.edad);
+
+        console.log(x.edad === null);
+
+        x.nacimiento = 1984;
+
+        console.log(x.nacimiento);
+
+        // delete x.nacimiento;
+
+        // console.log(x.nacimiento);
+
+        x.edad = () => { return 2025 - x.nacimiento; }
+
+        console.log( x.edad() );
+
+        console.mifuncion = () => { 
+            console.log("hola mundo");
+        }
+
+        let propiedad = "dni";
+
+        if (x[propiedad] === undefined) {
+            // persona
+        } else {
+            // ciudadano
+        }
+
+    </script>
+
+
+
+</head>
+<body>
+    <select name="" id="">
+    <option value="1">valor 1</option>
+    <option value="2">valor 2</option>
+    </select>
+    
+</body>
+</html>

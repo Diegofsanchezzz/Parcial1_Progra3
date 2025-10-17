@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="getInicial">getInicial</button>
+    <button id="btnDelete">delete</button>
+    <button id="btnAlta">Alta</button>
+
+    <div id="div">
+    </div>
+
+    <script>
+    function $(id){return document.getElementById(id)}
+
+    var url = "https://examenesutn.vercel.app/api/PersonasFutbolistasProfesionales";
+
+    function getInicial(){
+        let xhttp = new XMLHttpRequest();
+        xhttp.onreadystatechange = function(){
+            if(xhttp.readyState==4 && xhttp.status==200){
+                let respuesta = JSON.parse(xhttp.responseText);
+                console.log(respuesta);
+            }
+        }  
+        xhttp.open("GET", url);
+        xhttp.send();
+    }
+
+    function funcDelete(){
+    let id = 666;
+    let xhttp = new XMLHttpRequest();
+    xhttp.onreadystatechange = function(){
+        if(xhttp.readyState==4){
+            if(xhttp.status==200){
+                console.log("Respuesta: " + xhttp.responseText);
+            }
+            if(xhttp.status==500){
+                console.log("ERROR!!!!!!: " + xhttp.responseText);
+            }
+        }
+    }
+    xhttp.open("DELETE", url);
+    xhttp.setRequestHeader("Content-Type", "application/json");
+    xhttp.send(JSON.stringify({id:id}));
+    }
+
+    function funcAlta() {
+        let prof = {nombres:"juan", apellido:"perez", edad:30, titulo:"tecnico", facultad:"UTN", añograduacion:2020};
+        let xhttp = new XMLHttpRequest();
+         xhttp.onreadystatechange = function(){
+            if(xhttp.readyState==4){
+                if(xhttp.status==200){
+                    console.log("Respuesta: " + xhttp.responseText);
+                }
+                if(xhttp.status==500){
+                    console.log("ERROR!!!!!!: " + xhttp.responseText);
+                }
+            }
+    }
+        xhttp.open("POST", url);
+        xhttp.setRequestHeader("Content-Type", "application/json");
+        xhttp.send(JSON.stringify({prof}));
+        
+    }
+
+
+
+    $("getInicial").addEventListener("click", getInicial);
+    $("btnDelete").addEventListener("click", funcDelete);
+    $("btAlta").addEventListener("click", funcAlta);
+
+
+    </script>
+
+    <!-- <form id="formulario" action="">
+        <input id="txtcarta" type="text">
+        <button id="getInicial" type="submit">getInicial</button>
+
+        <button id="btndelete" >Delete</button>
+
+    </form>
+    <img id="imagen" height="50%" src="" alt="">
+    <script>
+        function $(id) {
+            return document.getElementById(id)
+        }
+
+
+
+
+        $("getInicial").addEventListener("click", getInicial)
+
+        $("btndelete").addEventListener("click", funDelete)
+
+
+        function buscarCarta(event) {
+            event.preventDefault();
+            let url = "https://api.scryfall.com/cards/named?fuzzy=";
+            let carta = $("txtcarta").value;
+            let xhttp = new XMLHttpRequest();
+            xhttp.onreadystatechange = function(){
+                if(xhttp.readyState==4 && xhttp.status==200){
+                     let respuesta = JSON.parse(xhttp.responseText);
+                     let jpgSmall = respuesta.image_uris.large;
+                     let img = $("imagen");
+                     img.setAttribute("src", jpgSmall);
+
+                }
+            }
+            xhttp.open("GET", url+carta, true);
+            xhttp.send();   
+            console.log("ahora si")
+
+        }
+
+        $("formulario").addEventListener("submit", buscarCarta) -->
+
+
+    </script>
+</body>
+</html>

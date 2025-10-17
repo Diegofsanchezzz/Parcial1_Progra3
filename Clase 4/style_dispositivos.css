@@ -1,0 +1,100 @@
+body{
+    background-color: antiquewhite;
+}
+
+/*Diseño mobile*/
+
+.grid-container{
+    display: grid;
+    background-color: lightcoral;
+    width: 90%;
+} 
+
+.grid-element{
+    background-color: lightcoral;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+
+}
+
+.header{
+    background-color: darkblue;
+    grid-area: header;
+}
+
+.menu{
+    background-color: red;
+    grid-area: menu;
+}
+.hero{
+    background-color: lightblue;
+    grid-area: hero;
+}
+
+.main{
+    background-color: blue;
+    grid-area: main;
+}
+.banner{
+    background-color: green;
+    grid-area: banner;
+}
+.extra{
+    background-color: yellow;
+    grid-area: extra;
+}
+.imagen{
+    background-color: aqua;
+grid-area: imagen;
+}
+
+@media (min-width: 460px){
+    body{
+    background-color: rgb(0, 179, 255);
+    }
+
+    .grid-container{
+    display: grid;
+    margin: 20px;
+    width: 90%;
+    grid-template-rows: repeat(11, 100px);
+    grid-template-areas:'header header header header' 
+                        'hero hero hero hero'
+                        'hero hero hero hero'
+                        'hero hero hero hero'
+                        'menu main main main'
+                        'menu main main main'
+                        'menu main main main'
+                        'menu banner banner banner'
+                        'menu banner banner banner'
+                        'menu extra extra imagen';
+    } 
+
+
+}
+
+@media (min-width: 1000px){
+    body{
+    background-color: rgb(0, 179, 255);
+    }
+
+    .grid-container{
+    display: grid;
+    margin: 20px;
+    width: 90%;
+    grid-template-rows: repeat(11, 100px);
+    grid-template-areas:'header menu menu menu' 
+                        'hero hero hero hero'
+                        'hero hero hero hero'
+                        'hero hero hero hero'
+                        'main main blanco imagen'
+                        'main main blanco imagen'
+                        'main main blanco extra'
+                        'main main blanco extra'
+                        'banner banner banner banner'
+                        'banner banner banner banner';
+    } 
+
+
+}

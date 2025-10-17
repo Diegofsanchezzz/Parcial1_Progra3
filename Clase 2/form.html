@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1> Formulario de creacion de usuario</h1>
+
+    </header>
+
+    <section>
+        <form>
+            <label for="name"> Nombre y apellido</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <input 
+            type="text" 
+            name="name"
+            id="name" 
+            placeholder="Diego Sanchez" 
+            autofocus
+            autofocus
+            required
+            value="Juan Perez" />
+
+            <br>
+
+            <label for="password"> Constraseña</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <input 
+            type="password" 
+            name="name" 
+            id="password" 
+            placeholder="Ingrese su Constraseña..."
+            minlength="8"
+            maxlength="16"
+            pattern="(a-z){8}"
+            />
+
+            <br>
+
+            <label for="age"> Edad</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <input 
+            type="number"
+            name="number"
+            id="number" 
+            placeholder="18"
+            min="18"
+            max="32"
+            />
+
+            <br>
+
+            <label for="email"> Email</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <input 
+            type="email" 
+            name="email" 
+            id="email" 
+            placeholder="usuario.@exameple.com"
+            required
+            />
+
+            <br>
+            
+            <label for="phone"> Telefono</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <input 
+            type="tel" 
+            name="phone" 
+            id="phone" 
+            placeholder="Ingrese su Telefono"
+            required
+            />
+
+            <br>
+
+            <label for="fechadeNacimiento"> Fecha de Nacimiento</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <input 
+            type="date" 
+            name="fechadeNacimiento" 
+            id="fechadeNacimiento" 
+            required
+            />
+
+            <br>
+
+            <label for="descripcion"> descripcion</label>
+            <!-- label es lo que se le muestra al usuario -->
+            <textarea 
+            name="descripcion" 
+            id="descripcion" 
+            rows="5" 
+            cols="50"
+            placeholder="Ingrese descripcion">
+            </textarea>
+
+            <br>
+
+            <label for="s">Sexo</label>
+            <select 
+            name="s" 
+            id="s"
+            >
+                <option disabled selected>Seleccione un genero</option>
+                <option value="M">Masculino</option>
+                <option value="F">Femenino</option>
+                <option value="O">Otros </option>
+            </select>
+
+            <br>
+
+            <div>
+                <p>Turno de Cursada</p>
+                <label for=""> 
+                    <input type="radio" name="turno" value="TM">Turno Mañana </label>
+                    <br>
+                <label for=""> <input type="radio" name="turno" value="TT" >Turno Tarde </label>
+                <!-- checked lo que hace es que este este preseleccionado -->
+                <br>
+                <input type="radio" name="turno" value="TN" id="TN" checked>
+                <label for="TN"> Turno noche</label>
+            </div>
+
+            <br>
+
+            <input type="checkbox" id="tyc" name="aceptaTYC" required>
+            <label for="tyc"> Terminos y condiciones</label>
+            <!-- es id es para que al clickear sobre el nombre en la opcion,
+            se marque sin necesidad de darla a la casilla -->
+
+            <br>
+            <input type="submit" value="Enviar formulario">
+            <button type="submit">Enviar formulario </button>
+            <!--button en este caso esta cmpliend la misma funcion que el 
+            primer input ya que button por defecto es submit -->
+            <input type="reset">
+            
+            
+        </form>
+    </section>
+
+    <footer>
+        <p> Hecho para la utn</p>
+    </footer>
+</body>
+</html>

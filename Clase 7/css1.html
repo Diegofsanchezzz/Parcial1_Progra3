@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        th {
+            border: solid black 1px;
+        }
+        td {
+            border: solid black 1px;
+        }
+
+    </style>
+
+
+</head>
+<body id="cuerpo">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>DNI</th>
+                <th>Accion</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            <tr>
+                <td>Juan</td>
+                <td>Perez</td>
+                <td>123</td>
+                <td><button>Borrar</button></td>
+            </tr>
+            <tr>
+                <td>Maria</td>
+                <td>Jose</td>
+                <td>456</td>
+                <td><button>Borrar</button></td>
+
+            </tr>
+        </tbody>
+        <button type="button" id="btnCargar">Cargar Personas</button>
+    </table>
+
+
+
+    
+    <script>
+        function $(id){
+            return document.getElementById(id);
+        }
+
+        let respuesta = '[{"nombre":"Horacio", "apellido":"Serrano", "dni":21842154},{"nombre":"Lucas", "apellido":"Farjat", "dni":74183}]';
+
+        function ActualizarTabla(){
+            let tbody = $("tbody");
+            tbody.innerHTML="";
+            let personas = JSON.parse(respuesta);
+            let filas = "";
+            personas.forEach(e => {
+                filas = filas + `<tr><td>${e.nombre}</td><td>${e.apellido}</td><td>${e.dni}</td><td><button id="borrar_${e.dni}">Borrar</button></td>
+                    </tr>`});
+            tbody.innerHTML=filas;
+            personas.forEach(e => {
+                let boton = $(`borrar_${e.dni}` );
+                boton.addEventListener("click", ()=>{alert(e.apellido+", "+e.nombre)})
+
+        });
+    }
+
+    function ActualizarTabla2(){
+    let tbody = $("tbody");
+    tbody.innerHTML="";
+    let personas = JSON.parse(respuesta);
+    personas.forEach( p => {
+        let fila = document.createElement("tr");
+        let celda = document.createElement("td");
+        celda.appendChild(document.createTextNode(p.nombre));
+        fila.appendChild(celda);
+
+        celda = document.createElement("td");
+        celda.appendChild(document.createTextNode(p.apellido));
+        fila.appendChild(celda);
+
+        celda = document.createElement("td");
+        celda.appendChild(document.createTextNode(p.dni.toString()));
+        fila.appendChild(celda);
+        celda = document.createElement("td");
+        let boton = document.createElement("button");
+ 
+
+
+
+        boton.appendChild(document.createTextNode("Alerta"));
+        boton.addEventListener("click", 
+        
+             ()=>{alert(p.apellido+", "+p.nombre)});
+
+        celda.appendChild(boton);
+        fila.appendChild(celda);
+        tbody.appendChild(fila);
+
+        });
+    }
+
+
+
+
+
+
+        let boton = $("btnCargar");
+        boton.addEventListener("click", ActualizarTabla2);
+</script>
+
+
+    
+
+
+
+ 
+</body>
+</html> 

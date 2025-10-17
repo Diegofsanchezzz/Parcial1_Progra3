@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+
+    <!-- <link rel="stylesheet" href="/Clase 2/micss.css"> -->
+    
+    <!-- <style>
+        #cuerpo{
+            background-color: red;
+        }
+    </style> -->
+
+    <style>
+        body{
+            background-color: blue;
+            height: 100vh;
+            width: 100vw;
+
+        }
+
+        div{
+            height: 15%;
+            width: 15%;
+            background-color: white;
+
+        }
+/* 
+        .alta{
+            height: 30%;
+        }
+
+        .roja{
+            background-color: red;
+        }
+
+        #divNegra{
+            background-color: black;
+        } */
+
+        span{
+            display: block;
+            height: 50%;
+            width: 50%;
+            background-color: rgb(242, 12, 150);
+        }
+
+        .valida{
+            background-color: greenyellow;
+        }
+
+        .div.error{
+            background-color: red;
+        }
+
+        div.span{
+            background-color: chocolate;
+        }
+
+    </style>
+
+
+
+</head>
+<!-- <body id="cuerpo" style="background-color: black;"> -->
+    
+    <body>
+
+        <!-- <div class="alta roja"></div>
+        <br>
+        <div></div>
+        <br>
+        <div id="divNegra" class="alta"></div>
+        <br>        
+        <div></div>
+        <br>
+        <div></div>
+        <br>
+        <div></div> -->
+
+        <!-- <div> <form><button>validar</button></form></div>
+        <br>
+        <div> <form><button>validar</button></form></div>
+        <br> -->
+        <div> <form><button>validar</button></form></div>
+        <br>
+        <div>
+            <span>
+                <form> <button>validar</button></form>
+            </span>
+        </div>
+
+        <br>
+        <span class="error"><form><button>validar</button></form></span>
+                
+
+</body>
+</html>
+
+
+<!-- tipos de inclusión de CSS en tu código y dónde aparecen:
+
+ 1. CSS externo (en archivo aparte)
+
+Lo intentaste usar, pero está comentado:
+
+< <link rel="stylesheet" href="/Clase 2/micss.css"> -->
+
+
+<!--  Aquí se incluiría un archivo micss.css. Eso es inclusión externa.
+
+ 2. CSS interno (en <style> dentro del <head>)
+
+Sí lo estás usando:
+
+<style>
+    body {
+        background-color: blue;
+        height: 100vh;
+        width: 100vw;
+    }
+    div {
+        height: 15%;
+        width: 15%;
+        background-color: white;
+    }
+    span {
+        display: block;
+        height: 50%;
+        width: 50%;
+        background-color: rgb(242, 12, 150);
+    }
+    .valida {
+        background-color: greenyellow;
+    }
+    .div.error {
+        background-color: red;
+    }
+    div.span {
+        background-color: chocolate;
+    }
+</style> -->
+
+<!--  Eso es CSS interno.
+ 3. CSS en línea (inline)
+
+Está en este fragmento, pero lo tienes comentado:
+
+ <body id="cuerpo" style="background-color: black;"> -->
+<!-- 
+
+ Aquí el style="background-color: black;" es inclusión en línea.
+
+ En resumen de tu HTML actual:
+
+In-line → En <body ... style="..."> (comentado).
+
+Interno → Dentro de <style>...</style> en el <head>.
+
+Externo → Con <link rel="stylesheet" ...> (comentado). --> 
+

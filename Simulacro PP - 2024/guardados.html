@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <title>Cartas Guardadas</title>
+</head>
+<body>
+  <main class="m-2">
+    <header>
+      <h1>Guardados</h1>
+      <h3>Cartas almacenadas en LocalStorage</h3>
+    </header>
+    <nav id="panel-izquierda">
+      <a href="./index.html">Inicio</a>
+      <a href="./guardados.html">Guardados</a>
+    </nav>
+
+    <section id="principal">
+      <div class="controls mb-3">
+        <button id="ordenarPrecioAsc" class="btn btn-outline-primary btn-sm">Precio ↑</button>
+        <button id="ordenarPrecioDesc" class="btn btn-outline-primary btn-sm">Precio ↓</button>
+        <button id="ordenarNombre" class="btn btn-outline-primary btn-sm">Nombre A→Z</button>
+      </div>
+
+      <div id="series">
+        <!-- Aquí se van a renderizar las cartas guardadas -->
+      </div>
+    </section>
+  </main>
+
+  <script src="carta.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const cont = document.getElementById('series');
+      const KEY = 'cartasGuardadas';
+
+      function getSaved() {
+        return JSON.parse(localStorage.getItem(KEY) || '[]'); // array de strings JSON
+      }
+
+      function renderFromArray(arr) {
+        cont.innerHTML = '';
+        if (!arr.length) {
+          cont.innerHTML = '<p>No tienes cartas guardadas.</p>';
+          return;
+        }
+        arr.forEach(item => {
+          const carta = Carta.createFromJsonString(item); // acepta string u objeto
+          if (carta) cont.appendChild(carta.createHtmlElement());
+        });
+      }
+
+      // render inicial
+      renderFromArray(getSaved());
+
+      // ordenamientos
+      document.getElementById('ordenarPrecioAsc').addEventListener('click', () => {
+        const objs = getSaved().map(s => JSON.parse(s));
+        objs.sort((a,b) => (Number(a.precio)||0) - (Number(b.precio)||0));
+        renderFromArray(objs);
+      });
+
+      document.getElementById('ordenarPrecioDesc').addEventListener('click', () => {
+        const objs = getSaved().map(s => JSON.parse(s));
+        objs.sort((a,b) => (Number(b.precio)||0) - (Number(a.precio)||0));
+        renderFromArray(objs);
+      });
+
+      document.getElementById('ordenarNombre').addEventListener('click', () => {
+        const objs = getSaved().map(s => JSON.parse(s));
+        objs.sort((a,b) => {
+          const na = (a.nombre||a.name||'').toString().toLowerCase();
+          const nb = (b.nombre||b.name||'').toString().toLowerCase();
+          return na.localeCompare(nb);
+        });
+        renderFromArray(objs);
+      });
+    });
+  </script>
+</body>
+</html>

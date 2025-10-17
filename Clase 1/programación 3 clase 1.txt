@@ -1,0 +1,81 @@
+programación 3 clase 1
+
+los datos que voy a ver los saco del servidor(BACKEND), la base de datos puede o bien estar dentro del servidor o puede estar afuera 
+
+-buscar: Fuente de la verdad dentro del servidor
+
+-que hace apache
+
+-RUTAS ABSOLUTAS Y RELATIVAS
+
+
+PAGINA WEB
+ES UN DOCUMENTO HTML
+HTML ES UN TIPO DE DOCUMENTO
+HAY ESTATICAS O DINAMICAS
+
+HTML representa el contenido y ssl representa la apariencia del contenido
+
+Sintaxis html:
+
+<h1 align="center"> ... </h1>
+
+
+Atributos
+Son configuraciones adicionales de los elementos que ajustan su comportamiento de diversas formas.
+
+Valores
+Nos permiten definir las configuraciones. Siempre van a estar escritos entre comillas " " y luego de un signo de igual =.
+
+Contenido
+Todo aquello que escribamos entre las etiquetas de apertura y cierre de un elemento, conformarán su contenido.
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">  <!-- para evitar error como la ñ en otros idiomas y asi --> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!--le indica al browser como debe leer la pagina, de ancho a ancho y al 100%  --> 
+
+    <title>Clase 1</title>  <!-- esto es lo unico que va a ver el usuario  --> 
+    <style>
+
+    </style>
+
+</head>
+
+<body>
+    <h1>Titulo</h1>
+    <h2> Sub Titulo</h2>
+</body>
+
+</html>
+
+
+
+EDITANDO NUESTRAS LISTAS ORDENADAS
+
+<ol type="1">
+Atributo → type
+Nos permite cambiar él tipo de viñeta de la lista.
+
+Valor
+1 - Numérica
+A - Alfabética (mayúscula)
+I - Numérica romana
+
+
+<ol start="5">
+Atributo → start
+Nos permite modificar desde donde empieza nuestra lista
+
+
+
+
+
+
+
+

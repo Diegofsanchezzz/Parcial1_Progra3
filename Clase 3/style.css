@@ -1,0 +1,131 @@
+/* body{
+    background-color: antiquewhite;
+} */
+
+/* .box{
+    width: 75px;
+    height: 75px;
+    background-color: aquamarine;
+    margin: 0px 10px 5px;
+
+}
+
+/* .box_1 {
+    /* position: relative; */
+    /* position: absolute; */
+    /*position: fixed;  esto hace que la caja se 
+    quede fija en un lugar mientras te puedes ir moviendo por la pagina
+    y te va ir siguiendo */
+
+
+/* .container{
+    position: relative ;
+}
+
+.box_2 {
+    position: absolute;
+    left: 95px;
+    top: 0px
+}
+
+.box_3 {
+    position: absolute;
+    left: 190px;
+    top: 0px
+}
+
+.box_4 {
+    position: absolute;
+    left: 28 5px;
+    top: 0px
+}
+
+.box2{
+    width: 75px;
+    height: 75px;
+    background-color: cadetblue;
+    margin: 5px 10px;
+
+
+}
+
+.c1{
+    position: relative;
+    top: 100px;
+    left: 50px;
+    background-color: brown ;
+    z-index: 1;
+
+}
+
+.c2{
+    position: relative;
+    z-index: 2;
+}
+
+.c3{
+    position: relative;
+    z-index: 2;
+} */ */
+
+
+
+
+
+
+/* ESTO ES LA MENERA LLAMADA
+        FIRST MOBILE(mas popular)
+        
+SI LO HAGO A LA INVERSA ES 
+        FIRST DESKTOP*/
+
+
+body{
+    background-color: antiquewhite;
+}
+
+.top{
+    background-color: red;
+    height: 50vh;
+    width: 50vw;
+}
+
+
+/* hover: hace que al pasar el mouse por arriba de el, interactue y haga lo que ponga abajo,
+que aqui lo quehace es que cambie de color mistras este el mouse sobre el*/
+.top:hover{
+    background-color: chocolate;
+}
+
+.botton{
+    background-color: blue;
+    height: 50vh;
+}
+
+
+/* nth-child(): nos permite selecionar algo e interactuar o modificarlo*/
+p:nth-child(2){
+    color: yellowgreen;
+}
+
+@media (min-width: 480px){
+    .top{
+    background-color: rgb(255, 102, 0);
+    height: 40vh;
+    }
+    .botton{
+    background-color: rgb(110, 110, 233);
+    height: 60vh;
+    }
+}
+
+@media (min-width: 1000px){
+    .top{
+    background-color: rgb(4, 2, 0);
+    height: 40vh;
+    }
+    .botton{
+    background-color: beige; 
+    height: 60vh;
+    }
+} 
